@@ -63,8 +63,6 @@ const About = () => {
       </div>
 
       {/* Floating Animations */}
-      {/* <div className="absolute -top-20 left-10 w-40 h-40 bg-blue-500 opacity-20 rounded-full blur-3xl animate-pulse"></div>
-      <div className="absolute -bottom-0 right-10 w-52 h-52 bg-pink-500 opacity-20 rounded-full blur-3xl animate-pulse"></div> */}
      <motion.div
         className="absolute top-10 left-10 w-64 h-64 bg-yellow-500 opacity-20 rounded-full blur-3xl z-10"
         animate={{ x: [0, 15, -15, 0], y: [0, -15, 15, 0] }}
